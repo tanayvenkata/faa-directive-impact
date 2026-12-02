@@ -1,0 +1,5 @@
+#!/bin/sh
+# Fast local gate; CI runs the full test suite. Enable with: git config core.hooksPath .githooks
+set -e
+uv run ruff check .
+uv run ruff format --check .

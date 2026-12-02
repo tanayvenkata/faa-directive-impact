@@ -52,6 +52,9 @@ management, and a root `Makefile` as the documented command entry point.
 - `make lint` — run Ruff lint checks.
 - `make format` — apply Ruff formatting.
 - `make check` — run lint and tests.
+- After cloning, run `git config core.hooksPath .githooks`; the pre-commit hook
+  runs Ruff lint and format checks. CI (`.github/workflows/ci.yml`, job `test`)
+  runs lint, format check and the full test suite on every PR and push to `main`.
 - `make acquire DOCS="2025-10764 2025-18469"` — live network call; acquire
   every expected representation into `STORAGE_ROOT` (default `data/`) and
   write a raw-generation manifest for `CORPUS_TRACK` (default
