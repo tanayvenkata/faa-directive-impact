@@ -1,0 +1,56 @@
+{
+  "ad_numbers": [
+    "2026-24-10"
+  ],
+  "coverage_state": "outside_supported_scope",
+  "document_number": "2026-24950",
+  "effective_on": "2026-12-24",
+  "entry_sha256": "dc8497bed9ca73f86bf7c090570915cfe9bd7a4c2031eff5405ec3f376e5e32f",
+  "evidence": {
+    "search": {
+      "receipt_id": "receipt-20261210T031627Z-ae113108",
+      "receipt_path": "receipts/run-20261210T031627Z-a2403e8c/receipt-20261210T031627Z-ae113108.json",
+      "run_id": "run-20261210T031627Z-a2403e8c"
+    }
+  },
+  "faa_dockets": [
+    "FAA-2026-15288"
+  ],
+  "first_seen_generation_id": "gen-20261210T031627Z-a2403e8c",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24950/airworthiness-directives-engine-alliance-engines",
+  "kind": "final_rule",
+  "publication_date": "2026-12-09",
+  "scope": {
+    "basis": "title",
+    "coverage_state": "outside_supported_scope",
+    "detail": "The title does not name International Aero Engines; only the API metadata is kept.",
+    "models": [],
+    "needs_review": false
+  },
+  "source_entry": {
+    "action": "Final rule; request for comments.",
+    "citation": "91 FR 80349",
+    "correction_of": null,
+    "corrections": [],
+    "docket_ids": [
+      "Docket No. FAA-2026-15288",
+      "Project Identifier AD-2026-00143-E",
+      "Amendment 39-23534",
+      "AD 2026-24-10"
+    ],
+    "document_number": "2026-24950",
+    "effective_on": "2026-12-24",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24950/airworthiness-directives-engine-alliance-engines",
+    "publication_date": "2026-12-09",
+    "title": "Airworthiness Directives; Engine Alliance Engines",
+    "type": "Rule"
+  },
+  "title": "Airworthiness Directives; Engine Alliance Engines",
+  "versions": [
+    {
+      "entry_sha256": "dc8497bed9ca73f86bf7c090570915cfe9bd7a4c2031eff5405ec3f376e5e32f",
+      "generation_id": "gen-20261210T031627Z-a2403e8c",
+      "search_receipt_id": "receipt-20261210T031627Z-ae113108"
+    }
+  ]
+}
