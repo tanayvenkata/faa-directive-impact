@@ -1,0 +1,36 @@
+{
+  "acquisition_run_id": "run-20261211T055702Z-1e9bad6d",
+  "active_generation_id": "gen-20261211T055702Z-1e9bad6d",
+  "attempt_id": "attempt-20261211T055701Z-8b484825",
+  "checkpoint": "2026-12-10",
+  "corpus_track": "refreshable_discovery",
+  "counts": {
+    "changed": 0,
+    "failed": 0,
+    "new": 6,
+    "not_directive": 0,
+    "quarantined": 0,
+    "read_in_full": 0,
+    "reread": 0,
+    "searched": 11,
+    "unchanged": 5
+  },
+  "decision_receipt_id": "decision-20261211T055702Z-7a7a4deb",
+  "failures": [],
+  "finished_at_utc": "2026-12-11T05:57:02Z",
+  "generation_id": "gen-20261211T055702Z-1e9bad6d",
+  "new_documents": [
+    "2026-25133",
+    "2026-25134",
+    "2026-25136",
+    "2026-25156",
+    "2026-25157",
+    "2026-25158"
+  ],
+  "outcome": "promoted",
+  "search_receipt_ids": [
+    "receipt-20261211T055702Z-cac85803"
+  ],
+  "since": "2026-12-02",
+  "started_at_utc": "2026-12-11T05:57:01Z"
+}

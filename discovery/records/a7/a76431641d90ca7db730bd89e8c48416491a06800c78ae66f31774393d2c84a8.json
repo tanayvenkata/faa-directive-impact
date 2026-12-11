@@ -1,0 +1,56 @@
+{
+  "ad_numbers": [
+    "2026-25-03"
+  ],
+  "coverage_state": "outside_supported_scope",
+  "document_number": "2026-25158",
+  "effective_on": "2027-01-15",
+  "entry_sha256": "374a74f35460d6db62b601f65e68f47d2679c00a2f560d338997642b65663550",
+  "evidence": {
+    "search": {
+      "receipt_id": "receipt-20261211T055702Z-cac85803",
+      "receipt_path": "receipts/run-20261211T055702Z-1e9bad6d/receipt-20261211T055702Z-cac85803.json",
+      "run_id": "run-20261211T055702Z-1e9bad6d"
+    }
+  },
+  "faa_dockets": [
+    "FAA-2026-7231"
+  ],
+  "first_seen_generation_id": "gen-20261211T055702Z-1e9bad6d",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
+  "kind": "final_rule",
+  "publication_date": "2026-12-10",
+  "scope": {
+    "basis": "title",
+    "coverage_state": "outside_supported_scope",
+    "detail": "The title does not name International Aero Engines; only the API metadata is kept.",
+    "models": [],
+    "needs_review": false
+  },
+  "source_entry": {
+    "action": "Final rule.",
+    "citation": "91 FR 80850",
+    "correction_of": null,
+    "corrections": [],
+    "docket_ids": [
+      "Docket No. FAA-2026-7231",
+      "Project Identifier MCAI-2026-00112-R",
+      "Amendment 39-23538",
+      "AD 2026-25-03"
+    ],
+    "document_number": "2026-25158",
+    "effective_on": "2027-01-15",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
+    "publication_date": "2026-12-10",
+    "title": "Airworthiness Directives; Airbus Helicopters",
+    "type": "Rule"
+  },
+  "title": "Airworthiness Directives; Airbus Helicopters",
+  "versions": [
+    {
+      "entry_sha256": "374a74f35460d6db62b601f65e68f47d2679c00a2f560d338997642b65663550",
+      "generation_id": "gen-20261211T055702Z-1e9bad6d",
+      "search_receipt_id": "receipt-20261211T055702Z-cac85803"
+    }
+  ]
+}
