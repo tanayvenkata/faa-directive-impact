@@ -1,0 +1,56 @@
+{
+  "ad_numbers": [
+    "2026-25-07"
+  ],
+  "coverage_state": "outside_supported_scope",
+  "document_number": "2026-25320",
+  "effective_on": "2026-12-29",
+  "entry_sha256": "c9882bcb5134d1657081de6b52d15d88147bbd28842fbb32f00b972b1e0c2474",
+  "evidence": {
+    "search": {
+      "receipt_id": "receipt-20261213T043700Z-a60b621b",
+      "receipt_path": "receipts/run-20261213T043700Z-6d29a3db/receipt-20261213T043700Z-a60b621b.json",
+      "run_id": "run-20261213T043700Z-6d29a3db"
+    }
+  },
+  "faa_dockets": [
+    "FAA-2026-15299"
+  ],
+  "first_seen_generation_id": "gen-20261213T043700Z-6d29a3db",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+  "kind": "final_rule",
+  "publication_date": "2026-12-14",
+  "scope": {
+    "basis": "title",
+    "coverage_state": "outside_supported_scope",
+    "detail": "The title does not name International Aero Engines; only the API metadata is kept.",
+    "models": [],
+    "needs_review": false
+  },
+  "source_entry": {
+    "action": "Final rule; request for comments.",
+    "citation": "91 FR 82151",
+    "correction_of": null,
+    "corrections": [],
+    "docket_ids": [
+      "Docket No. FAA-2026-15299",
+      "Project Identifier MCAI-2026-01185-T",
+      "Amendment 39-23542",
+      "AD 2026-25-07"
+    ],
+    "document_number": "2026-25320",
+    "effective_on": "2026-12-29",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+    "publication_date": "2026-12-14",
+    "title": "Airworthiness Directives; Airbus SAS Airplanes",
+    "type": "Rule"
+  },
+  "title": "Airworthiness Directives; Airbus SAS Airplanes",
+  "versions": [
+    {
+      "entry_sha256": "c9882bcb5134d1657081de6b52d15d88147bbd28842fbb32f00b972b1e0c2474",
+      "generation_id": "gen-20261213T043700Z-6d29a3db",
+      "search_receipt_id": "receipt-20261213T043700Z-a60b621b"
+    }
+  ]
+}
