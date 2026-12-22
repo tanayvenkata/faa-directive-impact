@@ -1,0 +1,27 @@
+{
+  "acquisition_run_id": "run-20261222T192618Z-2dfe1823",
+  "active_generation_id": "gen-20261218T174442Z-1e37e9f5",
+  "attempt_id": "attempt-20261222T192618Z-1eb56935",
+  "checkpoint": "2026-12-18",
+  "corpus_track": "refreshable_discovery",
+  "counts": {
+    "changed": 0,
+    "failed": 0,
+    "new": 0,
+    "not_directive": 0,
+    "quarantined": 0,
+    "read_in_full": 0,
+    "reread": 0,
+    "searched": 2,
+    "unchanged": 2
+  },
+  "failures": [],
+  "finished_at_utc": "2026-12-22T19:26:18Z",
+  "new_documents": [],
+  "outcome": "no_change",
+  "search_receipt_ids": [
+    "receipt-20261222T192618Z-7d85d0e4"
+  ],
+  "since": "2026-12-11",
+  "started_at_utc": "2026-12-22T19:26:18Z"
+}
